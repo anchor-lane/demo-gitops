@@ -1,0 +1,16 @@
+# The page of my-blog in the Anchorlane portal. The owner must stay demo.
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: my-blog
+  description: Bitbucket
+  links:
+    - url: https://my-blog.dev.demo.anchor.localtest.me
+      title: App (dev)
+    - url: https://bitbucket.org/mohit-sg/my-blogs
+      title: Source
+spec:
+  type: service
+  lifecycle: experimental
+  owner: demo
+  system: anchor

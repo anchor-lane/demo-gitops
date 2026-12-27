@@ -1,0 +1,7 @@
+# How Anchorlane builds this app. A new commit on the branch starts a build.
+source:
+  repo: https://bitbucket.org/mohit-sg/my-blogs.git
+  branch: main
+  folder: .
+kind: service
+image: registry.gitlab.com/mohitsg96/my-server/my-blog
