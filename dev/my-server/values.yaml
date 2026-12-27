@@ -1,0 +1,12 @@
+# Settings of my-server in dev, for the Anchorlane chart anchor-app.
+kind: service
+system: anchor
+image:
+  repository: registry.gitlab.com/mohitsg96/my-server/my-server
+imagePullSecrets:
+  - name: registry-ff6717cb6e
+port: 3000
+probes:
+  livenessPath: /healthz
+ingress:
+  host: my-server.dev.demo.anchor.localtest.me
