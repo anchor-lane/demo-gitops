@@ -1,8 +1,0 @@
-kind: service
-image:
-  repository: registry.gitlab.com/mohitsg96/my-server/my-server
-port: 3000
-probes:
-  livenessPath: /
-ingress:
-  host: my-server.dev.demo.anchor.localtest.me
