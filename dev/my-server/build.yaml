@@ -1,0 +1,5 @@
+source:
+  repo: https://gitlab.com/MohitSG96/my-server.git
+  branch: main
+kind: service
+image: registry.gitlab.com/mohitsg96/my-server/my-server

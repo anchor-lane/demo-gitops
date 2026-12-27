@@ -1,0 +1,9 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: my-server
+  description: Built by Anchorlane
+spec:
+  type: service
+  lifecycle: experimental
+  owner: demo

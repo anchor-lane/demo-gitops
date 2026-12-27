@@ -1,0 +1,5 @@
+source:
+  repo: https://bitbucket.org/mohit-sg/my-blogs.git
+  branch: main
+kind: service
+image: registry.gitlab.com/mohitsg96/my-server/my-blogs
