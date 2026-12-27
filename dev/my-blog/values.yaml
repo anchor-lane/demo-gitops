@@ -3,6 +3,8 @@ kind: service
 system: anchor
 image:
   repository: registry.gitlab.com/mohitsg96/my-server/my-blog
+  tag: "3ef6a2e8ff71"
+  digest: "sha256:a3166bbb85d2c3212043b49e11646fe484d8f5e23a0dfc5372497fa96f32678e"
 imagePullSecrets:
   - name: registry-ff6717cb6e
 port: 3000
