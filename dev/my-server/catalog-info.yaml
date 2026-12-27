@@ -1,0 +1,16 @@
+# The page of my-server in the Anchorlane portal. The owner must stay demo.
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: my-server
+  description: Gitlabs Demo Service
+  links:
+    - url: https://my-server.dev.demo.anchor.localtest.me
+      title: App (dev)
+    - url: https://gitlab.com/MohitSG96/my-server
+      title: Source
+spec:
+  type: service
+  lifecycle: experimental
+  owner: demo
+  system: anchor
